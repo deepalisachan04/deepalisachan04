@@ -3,7 +3,7 @@
 - 💻 **Software developer** specialising in AI, data science and web development.
 - 🔭 Currently working on AI‑powered applications such as personal finance advisors, health chatbots and language translators.
 - 🌱 Learning more about generative AI and its applications in healthcare, finance and education.
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/deepali-sachan-49b63526a/) | deepalisachan04@gmail.com.
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/deepali-sachan-49b63526a/) | deepalisachan04@gmail.com or 2k22.cse.2211603@gmail.com
 - 🪪 Open to collaborations on AI, web projects or hackathons.
 
 #### My favourite projects
