@@ -1,7 +1,10 @@
 ![Deepali Sachan · Software and Applied AI](./profile-banner.svg)
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/deepali-sachan-49b63526a/"><strong>Connect on LinkedIn ↗</strong></a> &nbsp; · &nbsp; Open to entry-level software and applied AI roles
+  <a href="https://deepali-sachan-projects.lushjaguar512.chatgpt.site/"><strong>View my portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://deepali-sachan-projects.lushjaguar512.chatgpt.site/#directory">Browse all projects</a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/deepali-sachan-49b63526a/"><strong>Connect on LinkedIn ↗</strong></a><br>
+  Open to entry-level software and applied AI roles
 </p>
 
 ## Hi, I’m Deepali 👋
