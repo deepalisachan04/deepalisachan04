@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title">
+<title id="title">Deepali Sachan — Software and Applied AI</title>
+<defs>
+<linearGradient id="sky" x2="1" y2=".3"><stop stop-color="#101f26"/><stop offset="1" stop-color="#194b48"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe6ac"/><stop offset="1" stop-color="#ed8b69"/></linearGradient>
+<clipPath id="edge"><rect width="1200" height="340" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#edge)">
+<rect width="1200" height="340" fill="url(#sky)"/>
+<g fill="none" stroke="#9cd5bc" opacity=".3"><circle cx="953" cy="164" r="138"/><circle cx="953" cy="164" r="165"/><circle cx="953" cy="164" r="203"/></g>
+<circle cx="953" cy="164" r="106" fill="url(#sun)"/>
+<path d="M620 340 Q738 140 902 204 T1210 89 V350 H620" fill="#276662"/>
+<path d="M540 362 Q715 341 852 222 T1230 110 V380 H540" fill="#123437"/>
+<g stroke="#95ddc2" stroke-width="1.4" fill="none"><path d="M540 362 Q715 341 852 222 T1230 110" opacity="0.85"/>
+<path d="M540 365 Q715 337 852 227 T1230 120" opacity="0.83"/>
+<path d="M540 368 Q715 333 852 232 T1230 130" opacity="0.81"/>
+<path d="M540 371 Q715 329 852 237 T1230 140" opacity="0.79"/>
+<path d="M540 374 Q715 325 852 242 T1230 150" opacity="0.77"/>
+<path d="M540 377 Q715 321 852 247 T1230 160" opacity="0.76"/>
+<path d="M540 380 Q715 317 852 252 T1230 170" opacity="0.74"/>
+<path d="M540 383 Q715 313 852 257 T1230 180" opacity="0.72"/>
+<path d="M540 386 Q715 309 852 262 T1230 190" opacity="0.70"/>
+<path d="M540 389 Q715 305 852 267 T1230 200" opacity="0.68"/>
+<path d="M540 392 Q715 301 852 272 T1230 210" opacity="0.66"/>
+<path d="M540 395 Q715 297 852 277 T1230 220" opacity="0.64"/>
+<path d="M540 398 Q715 293 852 282 T1230 230" opacity="0.62"/>
+<path d="M540 401 Q715 289 852 287 T1230 240" opacity="0.60"/>
+<path d="M540 404 Q715 285 852 292 T1230 250" opacity="0.58"/>
+<path d="M540 407 Q715 281 852 297 T1230 260" opacity="0.56"/>
+<path d="M540 410 Q715 277 852 302 T1230 270" opacity="0.55"/>
+<path d="M540 413 Q715 273 852 307 T1230 280" opacity="0.53"/>
+<path d="M540 416 Q715 269 852 312 T1230 290" opacity="0.51"/>
+<path d="M540 419 Q715 265 852 317 T1230 300" opacity="0.49"/>
+<path d="M540 422 Q715 261 852 322 T1230 310" opacity="0.47"/>
+<path d="M540 425 Q715 257 852 327 T1230 320" opacity="0.45"/>
+<path d="M540 428 Q715 253 852 332 T1230 330" opacity="0.43"/>
+<path d="M540 431 Q715 249 852 337 T1230 340" opacity="0.41"/>
+<path d="M540 434 Q715 245 852 342 T1230 350" opacity="0.39"/>
+<path d="M540 437 Q715 241 852 347 T1230 360" opacity="0.38"/>
+<path d="M540 440 Q715 237 852 352 T1230 370" opacity="0.36"/>
+<path d="M540 443 Q715 233 852 357 T1230 380" opacity="0.34"/></g>
+<g fill="#ffdfa4"><path d="M753 59l3 13 12 3-12 3-3 13-3-13-12-3 12-3zm363 2 2 8 8 2-8 2-2 8-2-8-8-2 8-2z"/><circle cx="812" cy="122" r="3"/><circle cx="1077" cy="36" r="2"/><circle cx="698" cy="118" r="2"/></g>
+<path stroke="#f9c78c" stroke-width="5" d="M68 78h65"/>
+<text x="62" y="185" font-family="Georgia,DejaVu Serif,serif" font-size="76" fill="#fff6e5">Deepali Sachan</text>
+<text x="68" y="252" font-family="DejaVu Sans,Arial,sans-serif" font-size="25" letter-spacing="3" fill="#abe2cd">SOFTWARE &amp; APPLIED AI</text>
+</g></svg>

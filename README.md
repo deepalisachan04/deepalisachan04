@@ -1,13 +1,46 @@
-# Hi, I’m Deepali Sachan
+![Deepali Sachan · Software and Applied AI](./profile-banner.svg)
 
-I build Python applications that combine web interfaces, data analysis and AI. I’m looking for entry-level software and applied AI developer roles.
+<p align="center">
+  <a href="https://www.linkedin.com/in/deepali-sachan-49b63526a/"><strong>Connect on LinkedIn ↗</strong></a> &nbsp; · &nbsp; Open to entry-level software and applied AI roles
+</p>
 
-## Selected projects
+## Hi, I’m Deepali 👋
 
-| Project | What I built | Stack |
-|---|---|---|
-| [EduLoan AI](https://github.com/deepalisachan04/EduLoan-AI) | Repayment calculator, historical lender comparisons and AI-assisted chat | Next.js, Flask, SQLite, Gemini |
-| [SpendMind](https://github.com/deepalisachan04/spendmind) | Expense tracking, receipt text extraction and filtered Excel reports | Streamlit, pandas, Tesseract |
-| [Smart Health Assistant](https://github.com/deepalisachan04/Smart-Health-Assistant) | Educational symptom matching, appointment booking and PDF generation | Flask, SQLite |
+I like turning everyday questions into software you can try. How much does an extra year on a loan really cost? Where did this month’s spending go? Those two questions shaped my favorite projects.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/deepali-sachan-49b63526a/)
+I studied Computer Science and Engineering at **PSIT, Kanpur**. During my AI internship with **Infosys Springboard**, I worked on a call center assistant that used natural language processing to handle customer questions.
+
+## Two projects to try
+
+### [01 &nbsp; EduLoan AI ↗](https://github.com/deepalisachan04/EduLoan-AI)
+
+**What happens when a smaller monthly payment means paying more overall?**
+
+I built a loan calculator and a tool that explains how a student’s profile compares with historical lender criteria. Flask handles the calculations and screening rules, while Gemini powers an optional chat assistant.
+
+**Try it** &nbsp; Open the calculator, change the repayment term from 10 to 15 years, and compare the monthly payment with total interest.
+
+`Next.js` `Flask` `SQLite` `Gemini`
+
+### [02 &nbsp; SpendMind ↗](https://github.com/deepalisachan04/spendmind)
+
+**Which purchases were needs, and which were wants?**
+
+I built an expense tracker that lets you explore purchases by mood, category and date. It also extracts receipt text with Tesseract and exports filtered reports to Excel.
+
+**Try it** &nbsp; Set a ₹400 budget for Books, log a ₹500 purchase and check the budget alert.
+
+`Python` `Streamlit` `pandas` `Tesseract OCR`
+
+*Each project README includes a live app link and a quick browser demo.*
+
+## More of my work
+
+| Project | What you can explore |
+| --- | --- |
+| [Smart Health Assistant](https://github.com/deepalisachan04/Smart-Health-Assistant) | How a symptom-overlap algorithm ranks sample records, plus appointment booking and PDF generation. |
+| [Mental Health Bot](https://github.com/deepalisachan04/mentalhealth_bot) | How a chatbot remembers the last three exchanges and keeps conversations separate. |
+
+## Away from the keyboard
+
+I’m usually behind my camera, looking for the little details that make an ordinary scene worth a second look.
