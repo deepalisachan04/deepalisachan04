@@ -41,6 +41,3 @@ I built an expense tracker that lets you explore purchases by mood, category and
 | [Smart Health Assistant](https://github.com/deepalisachan04/Smart-Health-Assistant) | How a symptom-overlap algorithm ranks sample records, plus appointment booking and PDF generation. |
 | [Mental Health Bot](https://github.com/deepalisachan04/mentalhealth_bot) | How a chatbot remembers the last three exchanges and keeps conversations separate. |
 
-## Away from the keyboard
-
-I’m usually behind my camera, looking for the little details that make an ordinary scene worth a second look.
